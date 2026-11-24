@@ -205,8 +205,6 @@ Design
 
 </p>
 
-![]( https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
 <p align="center">
   <b>Code • Design • Build • Evolve</b>
 </p>
