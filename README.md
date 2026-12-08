@@ -38,7 +38,7 @@
 *  Ask me about **Full-Stack Development • MERN • APIs • Databases • Web Engineering**
 *  Exploring **Python • AI • Automation • Software Engineering**
 *  Interested in **UI/UX Design • SEO • Digital Strategy**
-*  Fun fact: **I enjoy turning late-night ideas into working code.**
+*  Fun fact: **I enjoy turning late-night ideas into working code**
 
 
 ##  Languages & Tools
