@@ -34,7 +34,7 @@
 ### About Me
 
 *  Currently working on [Blog Website](https://github.com/ehtishamaflaq3/Blog-Website)
-*  Currently learning **Advanced MERN Stack Development • Python • AI • Automation**
+*  Currently learning **Advanced MERN Stack Development • Python • AI • Automation **
 *  Ask me about **Full-Stack Development • MERN • APIs • Databases • Web Engineering**
 *  Exploring **Python • AI • Automation • Software Engineering**
 *  Interested in **UI/UX Design • SEO • Digital Strategy**
